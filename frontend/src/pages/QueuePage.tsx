@@ -5,7 +5,6 @@ import {
   Clock3,
   Stethoscope,
   CheckCircle2,
-  Users,
   AlertTriangle,
   Play,
   Check,
