@@ -1,0 +1,15 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" fill="none">
+  <defs>
+    <linearGradient id="mark" x1="12" y1="12" x2="105" y2="108" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#21C7B7"/>
+      <stop offset="1" stop-color="#087F78"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="112" height="112" rx="32" fill="#082F35"/>
+  <path d="M60 96S20 72 20 43C20 24 43 15 60 34C77 15 100 24 100 43C100 72 60 96 60 96Z" fill="url(#mark)"/>
+  <path d="M18 58H39L48 43L60 72L72 51L79 58H102" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M60 28V44M52 36H68" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <text x="136" y="62" fill="#102F39" font-family="Inter, Arial, sans-serif" font-size="43" font-weight="800" letter-spacing="-2">CareQueue</text>
+  <text x="139" y="88" fill="#64818A" font-family="Inter, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2.5">SMART HOSPITAL MANAGEMENT</text>
+</svg>

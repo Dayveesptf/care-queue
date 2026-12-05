@@ -1,0 +1,65 @@
+{
+  "config": {
+    "doctors": 1,
+    "arrivalsPerHour": 4.2,
+    "hours": 8,
+    "runs": 500,
+    "seed": 2026,
+    "agingPointsPerMinute": 0.2,
+    "mix": [
+      {
+        "priority": "EMERGENCY",
+        "share": 0.1
+      },
+      {
+        "priority": "HIGH",
+        "share": 0.25
+      },
+      {
+        "priority": "NORMAL",
+        "share": 0.65
+      }
+    ],
+    "meanServiceMinutes": {
+      "EMERGENCY": 20,
+      "HIGH": 15,
+      "NORMAL": 10
+    },
+    "starvationThresholdMin": 60
+  },
+  "summary": {
+    "FCFS": {
+      "patients": 16729,
+      "avgWaitAll": 38.62963451507358,
+      "avgWaitEmergency": 38.64537402494377,
+      "avgWaitHigh": 39.423830042006884,
+      "avgWaitNormal": 38.32735808287008,
+      "p95WaitNormal": 143.25236115644333,
+      "p95WaitAll": 144.17285906760566,
+      "maxWaitAll": 299.31015803186114,
+      "starvedPercent": 22.613425787554544
+    },
+    "STATIC_PRIORITY": {
+      "patients": 16729,
+      "avgWaitAll": 42.99357931839617,
+      "avgWaitEmergency": 10.803178073440531,
+      "avgWaitHigh": 18.862592879548465,
+      "avgWaitNormal": 56.76355586638913,
+      "p95WaitNormal": 224.93124271409442,
+      "p95WaitAll": 192.04748451427344,
+      "maxWaitAll": 499.86466373188546,
+      "starvedPercent": 23.25303365413354
+    },
+    "AGING_PRIORITY": {
+      "patients": 16729,
+      "avgWaitAll": 41.52833848722918,
+      "avgWaitEmergency": 10.9629756199964,
+      "avgWaitHigh": 35.15133899260107,
+      "avgWaitNormal": 48.356920387150616,
+      "p95WaitNormal": 172.11573715885203,
+      "p95WaitAll": 164.7897609321201,
+      "maxWaitAll": 330.7004862590512,
+      "starvedPercent": 25.48269472174069
+    }
+  }
+}

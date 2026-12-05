@@ -1,0 +1,4 @@
+strategy,patients,avgWaitAll,avgWaitEmergency,avgWaitHigh,avgWaitNormal,p95WaitNormal,p95WaitAll,maxWaitAll,starvedPercent
+FCFS,16729,38.63,38.65,39.42,38.33,143.25,144.17,299.31,22.61
+STATIC_PRIORITY,16729,42.99,10.80,18.86,56.76,224.93,192.05,499.86,23.25
+AGING_PRIORITY,16729,41.53,10.96,35.15,48.36,172.12,164.79,330.70,25.48
